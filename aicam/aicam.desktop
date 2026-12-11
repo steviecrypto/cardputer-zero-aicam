@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=AI Cam
+Comment=Point the camera, press ENTER, Mirage says what it sees (offline)
+Exec=/home/pi/vision-ai/bin/python /usr/share/APPLaunch/apps/aicam/aicam.py
+Icon=share/images/camera_100.png
+Terminal=false
+Type=Application
+Categories=Utility;
+StartupNotify=false
